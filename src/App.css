@@ -1,0 +1,94 @@
+.container{
+  width:90%;
+  margin:auto;
+  text-align:center;
+}
+
+
+h1{
+  color:white;
+}
+
+
+p{
+  color:white;
+}
+
+
+.topBox{
+
+  margin:25px;
+}
+
+
+input,
+select,
+button{
+  padding:12px;
+  margin:5px;
+  border:none;
+  border-radius:8px;
+}
+
+
+button{
+  background:#7c3aed;
+  color:white;
+  cursor:pointer;
+}
+
+
+.progressBar{
+  width:80%;
+  height:20px;
+  background:white;
+  border-radius:20px;
+  margin:auto;
+}
+
+
+.progress{
+  height:100%;
+  background:#22c55e;
+  border-radius:20px;
+}
+
+
+.taskCard{
+  background:
+  linear-gradient(
+    135deg,
+    #ffffff,
+    #f8fafc
+  );
+  border-left:
+  8px solid #7c3aed;
+  margin:25px 0;
+  padding:25px;
+  border-radius:20px;
+  box-shadow:
+  0 8px 20px
+  rgba(0,0,0,0.15);
+  transition:0.3s;
+}
+
+
+.taskCard:hover{
+  transform:
+  translateY(-5px);
+}
+
+
+.days{
+  display:flex;
+  justify-content:
+  center;
+  gap:10px;
+  flex-wrap:wrap;
+  margin:15px;
+}
+
+
+.deleteBtn{
+  background:#ef4444;
+}

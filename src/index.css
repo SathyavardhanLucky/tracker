@@ -1,0 +1,10 @@
+body{
+  margin:0;
+  font-family:Arial;
+  background:
+  linear-gradient(
+    to right,
+    #2563eb,
+    #7c3aed
+  );
+}
